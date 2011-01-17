@@ -2,6 +2,6 @@
 
 This is the new home of the OpenITG project, an open-source rhythm dancing game which is a fork of StepMania 3.95 with the goal of adding arcade-like ITG-style behavior and serving as a drop-in replacement for the ITG binary on arcade cabinents.
 
-* Bug Tracker: [[http://sourceforge.net/tracker/?group_id=239714&atid=1110556]]
-* Releases: [[http://sourceforge.net/projects/openitg/files/]]
-* Previous Project Page: [[http://openitg.gr-p.com/]]
+* [[Bug Tracker|http://sourceforge.net/tracker/?group_id=239714&atid=1110556]]
+* [[Releases|http://sourceforge.net/projects/openitg/files/]]
+* [[Previous Project Page|http://openitg.gr-p.com/]]
