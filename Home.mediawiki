@@ -7,6 +7,8 @@ This is the new home of the OpenITG project, an open-source rhythm dancing game 
 * [[Official Homepage (this page)|https://github.com/openitg/openitg/wiki]]
 * [[Download Releases|https://github.com/openitg/openitg/archives/master]]
 * [[Bug Tracker|http://wush.net/bugzilla/terabyte]]
+* IRC Channel: #openitg on irc.badnik.net
+* [[Project Source Code|https://github.com/openitg/openitg]]
 
 == Old Links (TODO: deprecate these) ==
 
