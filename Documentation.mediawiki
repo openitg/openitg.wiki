@@ -1,4 +1,4 @@
 =Documentation=
 
-* [[How to Check Out and Contribute|Documentation/Contribute]]
+* [[Documentation/Contribute|How to Check Out and Contribute]]
 
