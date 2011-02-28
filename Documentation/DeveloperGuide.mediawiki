@@ -1,0 +1,107 @@
+{toc}
+
+= Developer Guide =
+
+This document contains some general pointers for getting started working with
+OpenITG.
+
+== Overview ==
+
+Open source is by its nature often a "seat of your pants" adventure.  Some might
+say that OpenITG has "a bit of technical debt", others might insist that is an
+understatement.  Recently, however, we've done a lot of work to make developing
+OpenITG easier.  Some examples are listed below.
+
+=== Easier Building on Modern Linux ===
+
+Libraries and dependencies have been tweaked.  Home builds should now work
+better on modern linux.  Consult <pre>dependencies.txt</pre> for a list of
+debian packages to install to provide all your dependencies.  Arcade builds are
+easier to perform as the infrastructure is in place to set up a chroot
+automatically and install all the correct libraries and versions into it for
+building the arcade binary.
+
+Note that OpenITG does <b>NOT</b> presently support building on the amd64
+platform (x86_64).
+
+=== Easier Building of Home Releases ===
+
+There are now scripts in place which build the arcade and home version releases
+for Linux.  This means developers can more easily test exactly what will be
+released for the next release.  Make your changes, produce a release, and
+install just like future users would.  This should make "unnoticed breaks" much
+less common.
+
+=== Easier Building of Arcade Releases ===
+
+You can now build your own arcade release by simply running the attached script.
+Official releases will be signed by our private key which is not avaiable, but
+you can generate your own RSA keys and install your public key onto the machine
+the same way the OpenITG key is installed onto it, so that you may use your own
+releases via USB upgrader.
+
+== How do I...? ==
+
+=== Build Home Binary on Linux ===
+
+To build on any debian-based Linux (32-bit only) simply run the following commands:
+
+<pre>
+sudo apt-get install <list of dependencies from dependencies.txt>
+./build-home.sh
+</pre>
+
+Now you should have a <pre>openitg</pre> binary in the "src" directory.  To run
+it, however, it will need to be able to find all the theme data.  One way to do
+this is to create a release, see below.
+
+=== Build Home Binary on Windows ===
+
+TODO
+
+=== Build Arcade Binary on Linux ===
+
+To build the arcade binary, you must use a very old version of debian to get the
+correct libraries.  We accomplish this by creating a chroot.  Note that this
+process takes up about 1GB of disk space and will download a bunch of stuff from
+the internet.  "debootstrap", a debian tool, is required (but it is avaialable
+in most other distros as well).
+
+Building the chroot must be done as root.  Always be careful when working as
+root.  The first time you create your chroot, do the following:
+
+<pre>
+sudo ./chroot-arcade.sh `pwd` ~/chroot
+</pre>
+
+Where the first directory is the root of your git repo, and the second argument
+is where you want your chroot to live (should be empty and have ~1GB free disk
+space).
+
+You can "stop" your chroot (unmount everything in it so you can delete it, for
+example) by running unchroot.sh.
+
+<pre>
+sudo ./unchroot.sh ~/chroot
+</pre>
+
+In the future, after you have already created your chroot, you can "start" it
+again by running startchroot.sh.
+
+<pre>
+sudo ./startshroot.sh ~/chroot
+</pre>
+
+<b>NOTE: do NOT <pre>rm -rf ~/chroot</pre> without first running
+<pre>unchroot.sh</pre> or it will delete your entire git repo as it is
+bind-mounted into your chroot!</b>
+
+=== Build Home Release on Linux ===
+
+TODO
+
+=== Build Arcade Release on Linux ===
+
+TODO
+
+=== Build 

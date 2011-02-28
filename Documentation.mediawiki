@@ -1,4 +1,4 @@
 =Documentation=
 
-* [[How to Check Out and Contribute|Documentation/Contribute.mediawiki]]
+* [[How to Check Out and Contribute|Documentation/Contribute]]
 

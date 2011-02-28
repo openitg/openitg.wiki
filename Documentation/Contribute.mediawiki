@@ -1,3 +1,47 @@
-=How to Check Out and Contribute=
+= How to Check Out and Contribute =
 
-TODO
+== Check out the Code ==
+
+To just look at the code, you can make a read-only checkout by doing the
+following.  You will be able to make local changes and "commit" them locally,
+but you won't be able to push them anywhere to share them.
+
+=== Linux / Mac / Windows with cygwin ===
+
+# Install git.  For most Debian-based Linux distros, <pre>apt-get install git-core</pre>.
+# Clone the repository.  This fetches the entire history to your local computer so you can review history, see differences, and build the source. <pre>git clone git://github.com/openitg/openitg.git</pre>
+
+=== Windows ===
+
+# Download [TortiseGit|http://code.google.com/p/tortoisegit/downloads/list]
+# Clone the repository, URL is <pre>git://github.com/openitg/openitg.git</pre>
+
+== How to Contribute ==
+
+To contribute, instead of just checking out the code read-only, you should
+create your own "fork" in github so you can ask other people to review your
+changes and merge them into the project.
+
+# Create an account on [Github|https://github.com/signup/free], it's free!
+# Go to the [OpenITG Repository|https://github.com/openitg/openitg] and click "Fork"
+# Now you will be in your own copy of the repository.  You can clone it by following the directions above with the URL # <pre>git@github.com:<YOURNAME>/openitg.git</pre> or you can add it to an existing clone of the other repository by running <pre>git remote add personal git@github.com:openitg/openitg.git</pre>
+# Make your changers
+# Commit your changes locally:
+## Show modified or added files with <pre>git status</pre>
+## For each added or modified file, run <pre>git add file...</pre>
+## View the diff you are about to commit with <pre>git diff --cached</pre>
+## Commit the change with <pre>git commit</pre> - be sure to enter a suitable commit message to help us understand your change!
+# Once you have committed your changes locally, push them to your personal repo by running <pre>git push <remote> <branch>:master</pre> where remote is "origin" or "personal" depending on which you did for step 3 above, and branch is the branch you are working on (master by default).
+# Finally, Submit a "Pull Request"
+## On your personal repository page, click "Pull Request"
+## Write a short description of your change.  Be sure to include the goal, any bugs fixed, features added, etc, and any credit you wish to have.  
+## "Base Branch" is the branch you want to put your changes on (usually master) and "Head Branch" is the branch in your repository you made your changes to (often master).
+## Click "send pull request" to ask us to review your change and pull it into OpenITG!
+
+See?  Easy!  Also, you didn't have to ask us for any special permissions, or
+wait for us to respond, you could go and make your changes yourself, build and
+test your own copy, and have us merge your changes whenever someone has time.
+You never have to wait for us!
+
+For more details on how to develop OpenITG see [[Documentation/DeveloperGuide]].
+

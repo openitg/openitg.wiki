@@ -4,18 +4,19 @@ This is the new home of the OpenITG project, an open-source rhythm dancing game 
 
 == Project Links ==
 
-* [[Official Homepage (this page)|https://github.com/openitg/openitg/wiki]]
-* [[Download Releases|https://github.com/openitg/openitg/archives/master]]
-* [[Bug Tracker|http://wush.net/bugzilla/terabyte]]
-* [[Project Source Code|https://github.com/openitg/openitg]]
+* [Official Homepage (this page)|https://github.com/openitg/openitg/wiki]
+* [Download Releases|https://github.com/openitg/openitg/archives/master]
+* [Bug Tracker|http://wush.net/bugzilla/terabyte]
+* [Project Source Code|https://github.com/openitg/openitg]
 
 == Support ==
+
 * [[Documentation]]
 * IRC Channel: #openitg on irc.badnik.net
-* Forums: [[BoXoRRoXoRs|http://boxorroxors.net/viewforum.php?f=37]]
+* Forums: [BoXoRRoXoRs|http://boxorroxors.net/viewforum.php?f=37]
 
 == Old Links (TODO: deprecate these) ==
 
-* [[Sourceforge Bug Tracker (DO NOT USE)|http://sourceforge.net/tracker/?group_id=239714&atid=1110556]]
-* [[Previous Project Page|http://openitg.gr-p.com]]
-* [[Previous sourceforge project page|http://sourceforge.net/projects/openitg]]
+* [Sourceforge Bug Tracker (DO NOT USE)|http://sourceforge.net/tracker/?group_id=239714&atid=1110556]
+* [Previous Project Page|http://openitg.gr-p.com]
+* [Previous sourceforge project page|http://sourceforge.net/projects/openitg]
