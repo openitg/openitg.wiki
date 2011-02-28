@@ -2,4 +2,5 @@
 
 * [[Documentation-Contribute|How to Check Out and Contribute]]
 * [[Documentation-DeveloperGuide|Developer Guide]]
+* [[Documentation-FAQ|Frequently Asked Questions]]
 
