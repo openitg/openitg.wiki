@@ -1,4 +1,5 @@
 =Documentation=
 
-* [[Documentation/Contribute|How to Check Out and Contribute]]
+* [[Documentation-Contribute|How to Check Out and Contribute]]
+* [[Documentation-DeveloperGuide|Developer Guide]]
 
