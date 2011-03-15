@@ -1,4 +1,4 @@
-=Welcome to the Open In The Groove Project!=
+=Welcome to the OpenITG Project!=
 
 This is the new home of the OpenITG project, an open-source rhythm dancing game which is a fork of StepMania 3.95 with the goal of adding arcade-like ITG-style behavior and serving as a drop-in replacement for the ITG binary on arcade cabinets.
 
