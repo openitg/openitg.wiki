@@ -6,6 +6,8 @@ This page is the *work in progress* spec page for the internal profile feature. 
 
 * Must be enabled/disabled from the operator menu
 * Functions just like USB card profiles, except you chose from a list at the begining of a game somehow
+* Even when enabled, USB cards must still work also.
+* Must work with one USB profile and one internal profile for 2-player game
 * Remembers all settings, has "actual name" as well as 4 letter "top scores name"
 * Must support setting Editable.ini / Extra.ini, but not necessarily via the UI (might require editing on usb card then copying over using operator menu, *or* ssh access)
 * Must not require modification of machine outside installing OpenITG (i.e. must store data on /stats)
