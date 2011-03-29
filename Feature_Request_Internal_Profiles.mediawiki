@@ -15,3 +15,9 @@ This page is the *work in progress* spec page for the internal profile feature. 
 * Should have a way to "cancel" mid-game (similar to pulling your card before changes are written)
 * Should have theme integration for both defaultt and ITG3 theme
 * Should have operator menu options to copy profile to/from USB cards
+
+== Suggestions / Optional Features ==
+
+* When enabled, shows a "song wheel" from which you select an internal profile.  Any USB cards inserted show up here too.  COuld also allow "playing backwards" (p1 users p2 card, etc).
+* Implement a password on profiles!  Arbitrary length, only order matters not timing - people could dance their favorite part of their favorite song as a password so random jackasses don't muck with their profile.
+* A way to delete / clone / rename profiles from the operator menu
