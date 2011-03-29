@@ -1,0 +1,14 @@
+= Feature Request: Internal Profiles =
+
+This page is the *work in progress* spec page for the internal profile feature.  This feature has been requested but not yet approved or finalized.  Feel free to comment with ideas/suggestions.
+
+== Requirements ==
+
+* Functions just like USB card profiles, except you chose from a list at the begining of a game somehow
+* Remembers all settings, has "actual name" as well as 4 letter "top scores name"
+* Must support setting Editable.ini / Extra.ini, but not necessarily via the UI (might require ssh access to machine, that is ok)
+* Must not require modification of machine outside installing OpenITG (i.e. must store data on /stats)
+* Must not prevent reverting to r21 or other official ITG releases (i.e. cannot break the theme / stats data)
+* Should have a way to "cancel" mid-game (similar to pulling your card before changes are written)
+* Should have theme integration for both defaultt and ITG3 theme
+* Should have operator menu options to copy profile to/from USB cards
