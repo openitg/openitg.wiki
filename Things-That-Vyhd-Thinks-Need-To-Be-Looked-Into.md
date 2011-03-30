@@ -5,6 +5,8 @@
         * SongManager: Keep m_pSongs separate from m_pCustomSongs
         * SongManager: use LoadFromSongDir with a flag for custom songs?
 * General improvements
+    * crypto++
+        * get rid
     * LightsMapper
         * Allow per-game default mappings
     * ScreenEdit
