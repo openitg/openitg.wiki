@@ -1,13 +1,22 @@
+warning, incoming dumpstream
+
 * Brittle implementation
     * Custom song handling
         * ITG2 AC's implementation can load songs from the machine profile, should we?
         * Move custom song validation out of Song (into ScreenSelectMusic?)
+            * Remove prefs from PrefsManager; register them statically instead
         * SongManager: Keep m_pSongs separate from m_pCustomSongs
         * SongManager: use LoadFromSongDir with a flag for custom songs?
 * Lua subsystem
     * Adopt SM4/SM5's "LUA_REGISTER_DERIVED_CLASS"
     * Remove Luna declarations from headers (which probably requires the above)
     * Implement support for params in messages
+* USB profile integration
+    * Add "failed_no_signature" load state to Profile (or equivalent hackery)
+        * Load scores, data, and songs, but don't save stats when finished
+* ITG2 AC functionality
+    * Reproduce ITG2 AC's MachineGuid generation from serial key/dongle
+    * Fix inaccurate implementation of DiagnosticsUtil::GetNumMachineScores()
 * General improvements
     * crypto++
         * get rid
