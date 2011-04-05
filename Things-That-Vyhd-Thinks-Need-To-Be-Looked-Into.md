@@ -1,6 +1,12 @@
 warning, incoming dumpstream
 
-* Brittle implementation
+* Brittle implementations
+    * M-mods
+        * Define behavior for tweening in PlayerOptions
+    * Extra.ini handling
+        * Remove AllowExtraPlayerOptions, unless we have a reason to allow disabling it
+        * Centralize speed mod validation (currently duped in OptionRowHandler.cpp and Profile.cpp)
+        * Define separate functions for loading from Editable.ini and Extra.ini
     * Custom song handling
         * ITG2 AC's implementation can load songs from the machine profile, should we?
         * Move custom song validation out of Song (into ScreenSelectMusic?)
