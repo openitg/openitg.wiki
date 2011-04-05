@@ -1,18 +1,19 @@
 warning, incoming dumpstream
 
 * Brittle implementations
-    * M-mods
-        * Define behavior for tweening in PlayerOptions
-    * Extra.ini handling
-        * Remove AllowExtraPlayerOptions, unless we have a reason to allow disabling it
-        * Centralize speed mod validation (currently duped in OptionRowHandler.cpp and Profile.cpp)
-        * Define separate functions for loading from Editable.ini and Extra.ini
     * Custom song handling
         * ITG2 AC's implementation can load songs from the machine profile, should we?
         * Move custom song validation out of Song (into ScreenSelectMusic?)
             * Remove prefs from PrefsManager; register them statically instead
         * SongManager: Keep m_pSongs separate from m_pCustomSongs
         * SongManager: use LoadFromSongDir with a flag for custom songs?
+    * Extra.ini handling
+        * Remove AllowExtraPlayerOptions, unless we have a reason to allow disabling it
+        * Centralize speed mod validation (currently duped in OptionRowHandler.cpp and Profile.cpp)
+        * Define separate functions for loading from Editable.ini and Extra.ini
+    * M-mods
+        * Define behavior for tweening in PlayerOptions
+        * Handle M-mod scrolling separate from m_fScrollSpeed (so it can be tweened)
 * Lua subsystem
     * Adopt SM4/SM5's "LUA_REGISTER_DERIVED_CLASS"
     * Remove Luna declarations from headers (which probably requires the above)
@@ -26,6 +27,9 @@ warning, incoming dumpstream
 * General improvements
     * crypto++
         * get rid
+    * Cache
+        * Save cache data in single file format, gzip on save? (cut down on disk access)
+        * Look into ganking SM4's name-based caching (does it have any benefits for us?)
     * LightsMapper
         * Allow per-game default mappings
     * ScreenEdit
