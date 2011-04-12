@@ -13,8 +13,8 @@ but you won't be able to push them anywhere to share them.
 
 === Windows ===
 
-# Download [http://code.google.com/p/msysgit/ msysGit]. It's needed even if you use other tools.
-# Download [http://code.google.com/p/tortoisegit/downloads/list/ TortoiseGit]
+# Download [http://code.google.com/p/msysgit/ msysGit] and install it. It's needed even if you use other tools.
+# Download [http://code.google.com/p/tortoisegit/downloads/list/ TortoiseGit] and install it.
 # Clone the repository, URL is <pre>git://github.com/openitg/openitg.git</pre>
 
 == How to Contribute ==
