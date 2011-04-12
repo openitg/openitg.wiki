@@ -13,7 +13,8 @@ but you won't be able to push them anywhere to share them.
 
 === Windows ===
 
-# Download [TortiseGit|http://code.google.com/p/tortoisegit/downloads/list]
+# Download [http://code.google.com/p/msysgit/ msysGit]. It's needed even if you use other tools.
+# Download [http://code.google.com/p/tortoisegit/downloads/list/ TortoiseGit]
 # Clone the repository, URL is <pre>git://github.com/openitg/openitg.git</pre>
 
 == How to Contribute ==
@@ -22,8 +23,8 @@ To contribute, instead of just checking out the code read-only, you should
 create your own "fork" in github so you can ask other people to review your
 changes and merge them into the project.
 
-# Create an account on [Github|https://github.com/signup/free], it's free!
-# Go to the [OpenITG Repository|https://github.com/openitg/openitg] and click "Fork"
+# Create an account on [https://github.com/signup/free/ Github], it's free!
+# Go to the [https://github.com/openitg/openitg/ OpenITG Repository] and click "Fork"
 # Now you will be in your own copy of the repository.  You can clone it by following the directions above with the URL # <pre>git@github.com:<YOURNAME>/openitg.git</pre> or you can add it to an existing clone of the other repository by running <pre>git remote add personal git@github.com:openitg/openitg.git</pre>
 # Make your changers
 # Commit your changes locally:
