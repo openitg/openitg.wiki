@@ -14,8 +14,6 @@ warning, incoming dumpstream
     * M-mods
         * Define behavior for tweening in PlayerOptions
         * Handle M-mod scrolling separate from m_fScrollSpeed (so it can be tweened)
-    * Script versioning
-        * Implement something like http://pastebin.com/U5i8xgvK
 * Lua subsystem
     * Adopt SM4/SM5's "LUA_REGISTER_DERIVED_CLASS"
     * Remove Luna declarations from headers (which probably requires the above)
