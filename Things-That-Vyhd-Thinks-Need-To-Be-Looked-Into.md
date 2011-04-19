@@ -24,6 +24,10 @@ warning, incoming dumpstream
 * ITG2 AC functionality
     * Reproduce ITG2 AC's MachineGuid generation from serial key/dongle
     * Fix inaccurate implementation of DiagnosticsUtil::GetNumMachineScores()
+* Theme functionality
+    * Fix for widescreen (shared background, songwheel, gameplay)
+        * Include right-side border for song wheel? (perhaps only in 'home')
+    * Fix theme elements not being able to refer to elements in a parent theme
 * General improvements
     * crypto++
         * get rid
