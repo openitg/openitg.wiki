@@ -1,6 +1,9 @@
 warning, incoming dumpstream
 
 * Brittle implementations
+    * Patching
+        * Remove Linux-specific code for getting mountpoints - use FILEMAN->ResolvePath instead
+        * Implement cross-platform patching capabilities (universal patch, arcade patch?)
     * Custom song handling
         * ITG2 AC's implementation can load songs from the machine profile, should we?
         * Move custom song validation out of Song (into ScreenSelectMusic?)
