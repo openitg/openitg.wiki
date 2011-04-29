@@ -1,6 +1,9 @@
 warning, incoming dumpstream
 
 * Brittle implementations
+    * USB drivers
+        * Move USBDevice into arch/USB/
+        * Write a separate USBDriver or USBDriver_Impl for HIDs
     * Patching
         * Remove Linux-specific code for getting mountpoints - use FILEMAN->ResolvePath instead
         * Implement cross-platform patching capabilities (universal patch, arcade patch?)
