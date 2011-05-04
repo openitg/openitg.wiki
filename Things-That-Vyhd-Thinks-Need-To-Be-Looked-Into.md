@@ -27,9 +27,6 @@ warning, incoming dumpstream
 * USB profile integration
     * Add "failed_no_signature" load state to Profile (or equivalent hackery)
         * Load scores, data, and songs, but don't save stats when finished
-* ITG2 AC functionality
-    * Reproduce ITG2 AC's MachineGuid generation from serial key/dongle
-    * Fix inaccurate implementation of DiagnosticsUtil::GetNumMachineScores()
 * Theme functionality
     * Fix for widescreen (shared background, songwheel, gameplay)
         * Include right-side border for song wheel? (perhaps only in 'home')
