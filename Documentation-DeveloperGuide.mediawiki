@@ -62,9 +62,10 @@ To build a home binary under Windows you need the following elements:
 * The DirectX 9 SDK. The [[Summer 2004|http://www.microsoft.com/downloads/en/details.aspx?FamilyID=fd044a42-9912-42a3-9a9e-d857199f888e]] one works well.
 
 
-Once you have both elements installed you have to configure the DirectX SDK ''include'' and ''lib'' directories. To do that, go to '''Options''', and then go to ''Projects and Solutions/VC++ Directories''.
+Once you have both elements installed you have to configure the DirectX SDK ''include'' and ''lib'' directories in Visual C++. To do that, go to '''Options''', and then go to ''Projects and Solutions/VC++ Directories''.
 
-Once you configured the directories, open the '''OpenITG.sln''' file, and hit F7. If all ends successfully, the executable will be in a ''Program'' folder, in the same level as the ''src'' one.
+Once you configured the directories, open the '''OpenITG.sln''' file, make sure to select an appropriate build (by default it's at ''Debug''. Change it to ''Release-Home'' or ''Release-Home-SSE2'') and hit '''F7'''.<br> 
+If all ends successfully, the executable will be in a ''Program'' folder, in the same level as the ''src'' one.
 
 === Build Arcade Binary on Linux ===
 
