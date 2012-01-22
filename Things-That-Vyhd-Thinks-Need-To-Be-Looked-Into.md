@@ -12,6 +12,7 @@ warning, incoming dumpstream
         * Move custom song validation out of Song (into ScreenSelectMusic?)
             * Remove prefs from PrefsManager; register them statically instead
         * SongManager: Keep m_pSongs separate from m_pCustomSongs
+            * Consolidate m_pSongs, m_pCustomSongs, and m_pMachineSongs
         * SongManager: use LoadFromSongDir with a flag for custom songs?
     * Extra.ini handling
         * Remove AllowExtraPlayerOptions, unless we have a reason to allow disabling it
@@ -32,8 +33,6 @@ warning, incoming dumpstream
         * Include right-side border for song wheel? (perhaps only in 'home')
     * Fix theme elements not being able to refer to elements in a parent theme
 * General improvements
-    * crypto++
-        * get rid
     * Cache
         * Save cache data in single file format, gzip on save? (cut down on disk access)
         * Look into ganking SM4's name-based caching (does it have any benefits for us?)
