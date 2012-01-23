@@ -11,8 +11,6 @@ warning, incoming dumpstream
         * ITG2 AC's implementation can load songs from the machine profile, should we?
         * Move custom song validation out of Song (into ScreenSelectMusic?)
             * Remove prefs from PrefsManager; register them statically instead
-        * SongManager: Keep m_pSongs separate from m_pCustomSongs
-            * Consolidate m_pSongs, m_pCustomSongs, and m_pMachineSongs
         * SongManager: use LoadFromSongDir with a flag for custom songs?
     * Extra.ini handling
         * Remove AllowExtraPlayerOptions, unless we have a reason to allow disabling it
