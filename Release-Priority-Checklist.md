@@ -2,7 +2,6 @@
     * Go through the editor and make sure nothing crashes/acts badly
 
 * Important (do it unless we're crunching)
-    * Replace crypto++ with libtomcrypt/libtommath
     * Implement auto-save backup system in the song editor
     * Figure out why USB cards sometimes crash the game when loading certain custom songs
 
