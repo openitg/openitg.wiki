@@ -1,0 +1,20 @@
+= Per-Theme User Data =
+
+This page is a work-in-progress brainstorm of ideas/requirements for theme-based user data.
+
+= User Data =
+* Key/Value store: ''Key'' is always a string.  ''Value'' can be an integer, boolean, string, or array (LUA table).
+* LUA Frontend: themers should be able to retrieve data through an extension of PROFILEMAN's exported LUA API.  Examples: PROFILEMAN:GetUserData(PLAYER_NUM, "Experience_Stats"), PROFILEMAN:SetUserData(PLAYER_NUM, "Experience_Stats", stats)
+* static format: data on the backend will be stored on the memory card under UserData/<theme name>.xml where <theme name> is a sanitized FS-friendly version of the theme name.  XML is used so that data is merely parsed and not ran under a LUA VM, which would open up the possibility for exploits.
+** TODO: theme name collisions (i.e. recolors keeping the name of the theme to "default")?
+
+= Behavior =
+* The theme/LUA subsystem ("The Frontend") requires only two functions: one for storing and one for retrieving values on a key basis.
+* All data is stored in the backend under the Profile class.  The frontend is not required to explicitly keep track of any data on its own.
+* Data is committed to the memcard upon saving the profile (a.k.a. after the game is over for the player).
+
+= Some thinktank of other possible (read: optional) features =
+* IncrementUserData(PLAYER_NUM, ''Key'') -- under the assumption that the data stored as ''Key'' is an integer
+* Global User Data
+** Accessible to all themes
+** Would have its own separate API functions
