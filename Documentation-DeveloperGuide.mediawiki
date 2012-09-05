@@ -55,6 +55,40 @@ Now you should have a <pre>openitg</pre> binary in the "src" directory.  To run
 it, however, it will need to be able to find all the theme data.  One way to do
 this is to create a release, see below.
 
+=== Build Home Binary on Arch Linux (i686) ===
+
+Full update your system (always)
+<pre>
+# pacman -Syyu
+</pre>
+
+Install required packages that's not present in base and base-devel, libpng1.5 will bring the compilation to an error, just downgrade it.
+
+<pre>
+# pacman -S ffmpeg
+# pacman -S lua
+# pacman -Rdd libpng
+# pacman -U http://arm.konnichi.com/2009/11/01/extra/os/i686/libpng-1.2.39-1-i686.pkg.tar.gz
+# pacman -S autoconf2.13
+# ln -s /usr/lib/libswscale.so /usr/lib/libswscale.so.0 
+</pre>
+
+Before compile, edit in build-home.sh:
+
+<pre>
+...
+./configure --with-x --with-gnu-ld --enable-maintainer-mode
+...
+</pre>
+
+now start compiling 
+<pre>
+# ./build-home.sh
+</pre>
+
+You'll find the binary in src folder, if you wish to run on a fresh theme run generate-home-release.sh (need zip package) and execute openitg in run folder or extract home-tmp.zip.
+
+
 === Build Home Binary on Windows ===
 
 To build a home binary under Windows you need the following elements:
