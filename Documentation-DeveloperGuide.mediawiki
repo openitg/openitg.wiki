@@ -62,7 +62,7 @@ Full update your system (always)
 # pacman -Syyu
 </pre>
 
-Install required packages that's not present in base and base-devel, libpng1.5 will bring the compilation to an error, just downgrade it.
+Install required packages that's not present in base and base-devel, libpng15 will bring the compilation to an error, just downgrade it.
 
 <pre>
 # pacman -S ffmpeg
@@ -72,6 +72,16 @@ Install required packages that's not present in base and base-devel, libpng1.5 w
 # pacman -S autoconf2.13
 # ln -s /usr/lib/libswscale.so /usr/lib/libswscale.so.0 
 </pre>
+
+If you don't want to downgrade libpng15 (every DE need it) you have to edit RageSurface_Load_PNG.cpp:
+<pre>
+//line:
+52: RageFile *f = (RageFile *) png_get_io_ptr(png);
+78: error_info *info = (error_info *) png_get_error_ptr(png);
+88: error_info *info = (error_info *) png_get_error_ptr(png);
+162: png_set_expand_gray_1_2_4_to_8( png );
+</pre>
+Now you have libpng15 compatibility :)
 
 Before compile, edit in build-home.sh:
 
