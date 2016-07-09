@@ -103,7 +103,7 @@ You'll find the binary in src folder, if you wish to run on a fresh theme run ge
 
 To build a home binary under Windows you need the following elements:
 * Visual C++ (for now OpenITG only builds from Visual Studio 2008 onwards)
-* The DirectX 9 SDK. The [[Summer 2004|http://www.microsoft.com/downloads/en/details.aspx?FamilyID=fd044a42-9912-42a3-9a9e-d857199f888e]] one works well.
+* The DirectX 9 SDK. The [[June 2010|https://www.microsoft.com/en-us/download/details.aspx?id=6812]] one works well.
 
 
 Once you have both elements installed you have to configure the DirectX SDK ''include'' and ''lib'' directories in Visual C++. To do that, go to '''Options''', and then go to ''Projects and Solutions/VC++ Directories''.
@@ -147,6 +147,12 @@ sudo ./startshroot.sh ~/chroot
 <b>NOTE: do NOT <pre>rm -rf ~/chroot</pre> without first running
 <pre>unchroot.sh</pre> or it will delete your entire git repo as it is
 bind-mounted into your chroot!</b>
+
+When inside the chroot environment you can build an arcade binary by running:
+<pre>
+./build-arcade.sh
+</pre>
+You should now have an "openitg" binary in the directory "src".
 
 === Build Arcade Release on Linux ===
 To make an arcade release we need two things:<br>
