@@ -148,12 +148,35 @@ sudo ./startshroot.sh ~/chroot
 <pre>unchroot.sh</pre> or it will delete your entire git repo as it is
 bind-mounted into your chroot!</b>
 
+=== Build Arcade Release on Linux ===
+To make an arcade release we need two things:<br>
+1. An arcade binary already built. See the section "Build Arcade Binary on Linux".<br>
+2. An RSA key to sign the patch.<br>
+
+==== Creating an RSA key ====
+Install OpenSSL.<br>
+Create a private key.<br>
+<pre>
+openssl genrsa -out private.rsa.pem 1024
+</pre>
+This will outputs a private key in SSLeay pem format. But the tool that signs the patch is written i java and expects binary DER format private key.
+<pre>
+openssl pkcs8 -topk8 -inform pem -in private.rsa.pem -outform der -nocrypt -out private.rsa
+</pre>
+The public key (Patch.rsa) is used by openitg and itg and should be X.509 DER format
+<pre>
+openssl rsa -in private.rsa.pem -outform DER -pubout -out Patch.rsa
+rm private.rsa.pem
+</pre>
+
+==== Making a machine revision ====
+Change directory to the root of the openitg repository.<br>
+Referring to the private key created above, run the following command.
+<pre>
+./gen-arcade-patch.sh private.rsa
+</pre>
+That's it! You should now have a compatible ITG2 machine revision in the current folder. To install the machine revision, Patch.rsa must be placed in /stats on the arcade machine.
+
 === Build Home Release on Linux ===
 
 TODO
-
-=== Build Arcade Release on Linux ===
-
-TODO
-
-=== Build 
