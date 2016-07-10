@@ -181,7 +181,8 @@ Referring to the private key created above, run the following command.
 <pre>
 ./gen-arcade-patch.sh private.rsa
 </pre>
-That's it! You should now have a compatible ITG2 machine revision in the current folder. To install the machine revision, Patch.rsa must be placed in /stats on the arcade machine.
+That's it! You should now have a compatible ITG2 machine revision in the current folder. To install the machine revision, Patch.rsa must be placed in /stats on the arcade machine.<br>
+If you run into problems with itg2-util not building. Try installing libgcrypt-devel.
 
 === Build Home Release on Linux ===
 
